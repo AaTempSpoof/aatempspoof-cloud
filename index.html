@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="AaTempSpoof：不改分区、无需元模块的 Android 温度伪装与欧加真无上限内核温度墙工具。">
+  <meta name="description" content="AaTempSpoof：不改分区的 Android 温度伪装与充电控制模块，适配部分小米和欧加机型的内核温度墙；v15.8 测试版改善天玑平台电量兼容性。">
   <meta name="theme-color" content="#f4f6f7">
   <meta property="og:type" content="website">
   <meta property="og:title" content="AaTempSpoof">
-  <meta property="og:description" content="不改分区、无需元模块的欧加真无上限内核温度墙与充电控制">
+  <meta property="og:description" content="Android 温度伪装与充电控制：小米与欧加内核温度墙适配，测试版加入天玑电量兼容处理。">
   <meta property="og:url" content="https://aatempspoof.github.io/aatempspoof-cloud/">
   <link rel="canonical" href="https://aatempspoof.github.io/aatempspoof-cloud/">
   <title>AaTempSpoof｜Android 温度伪装与充电控制</title>
@@ -259,9 +259,32 @@
       letter-spacing: -.03em;
     }
 
-    .focus-head span {
-      color: var(--muted);
-      font-size: 13px;
+    .release-versions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .release-versions span {
+      padding: 3px 9px;
+      border-radius: 6px;
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    #test-version {
+      background: var(--warn-bg);
+      color: var(--warn);
+    }
+
+    .focus-channel {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--accent-dark);
+      font-size: 12px;
+      font-weight: 700;
     }
 
     .focus-grid {
@@ -1005,10 +1028,11 @@
           <p class="kicker">AaTempSpoof · ROOT</p>
           <h1><span>温度伪装</span><span class="title-accent">充电控制</span></h1>
           <p class="hero-copy">
-            不改系统分区，不用额外元模块。通过运行时内核温度数据链路接管，提供欧加真无上限内核温度墙、温度伪装与完整充电记录。
+            不改系统分区，无需额外元模块。提供温度伪装、内核温度墙与充电记录。内核温度墙已适配部分小米和欧加机型，测试版加入天玑平台电量兼容处理。
           </p>
           <div class="hero-actions">
             <a class="button" href="./sponsor.html">获取模块</a>
+            <a class="text-link" href="#focus">查看版本与适配</a>
             <a class="text-link" href="https://www.coolapk.com/u/33802586" target="_blank" rel="noopener noreferrer">作者酷安主页</a>
           </div>
         </div>
@@ -1028,6 +1052,35 @@
             <span>功率、温度、电量曲线、历史记录与数据导出</span>
           </div>
         </aside>
+      </div>
+    </section>
+
+    <section class="focus" id="focus" aria-labelledby="focus-title">
+      <div class="wrap">
+        <div class="focus-head">
+          <h2 id="focus-title">版本与适配</h2>
+          <div class="release-versions" role="group" aria-label="发布渠道">
+            <span id="stable-version">正式版 v15.7</span>
+            <span id="test-version">测试版 v15.8</span>
+          </div>
+        </div>
+        <div class="focus-grid">
+          <article class="focus-item">
+            <span class="focus-channel">v15.7 正式版</span>
+            <h3>小米内核温度墙</h3>
+            <p>部分具备对应内核温度通道的小米、Redmi 机型可设置内核温度墙，达到阈值时由原厂充电逻辑停充。 <a class="text-link" href="./changelog.md">查看 v15.7 公告</a></p>
+          </article>
+          <article class="focus-item">
+            <span class="focus-channel">v15.8 测试版</span>
+            <h3>天玑平台电量兼容</h3>
+            <p>开启「热控配置覆盖」且未启用电量伪装时，保留原厂电量上报，改善部分天玑机型的电量显示异常。实际效果以机型和固件为准。</p>
+          </article>
+          <article class="focus-item">
+            <span class="focus-channel">v15.8 测试版</span>
+            <h3>原生模块控制台</h3>
+            <p>从模块管理器的「执行」打开原生控制台。优化快速切页，保留页面双向横滑和液态玻璃底栏；修复后台恢复充电通知时控制台抢前台的问题。</p>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -1113,29 +1166,6 @@
       </div>
     </section>
 
-    <section class="focus" id="focus" aria-labelledby="focus-title">
-      <div class="wrap">
-        <div class="focus-head">
-          <h2 id="focus-title">当前版本重点</h2>
-          <span id="latest-version">当前最新版本：v14.7</span>
-        </div>
-        <div class="focus-grid">
-          <article class="focus-item">
-            <h3>内核电池温度伪装</h3>
-            <p>扩展上层 Gauge、底层虚拟 Gauge、USB、BTB、MOS 与充电 PMIC 温度来源，并加强退出恢复。</p>
-          </article>
-          <article class="focus-item">
-            <h3>充电温度墙适配</h3>
-            <p>统一协调普通电池伪装、动态伪装与内核温度墙，减少多层温度来源互相冲突。</p>
-          </article>
-          <article class="focus-item">
-            <h3>系统温控配置覆盖</h3>
-            <p>加强 GPU、DDR 与不同厂商热控配置的识别、挂载和回退处理。</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <section class="section" id="features" aria-labelledby="features-title">
       <div class="wrap">
         <div class="section-head">
@@ -1149,6 +1179,7 @@
             <h3>多源伪装配置</h3>
             <ul>
               <li>CPU、GPU、内存、电池和其他温度源可分别启停。</li>
+              <li>v15.8 测试版新增独立的通用 PMIC 温区，与充电 PMIC 分开设置。</li>
               <li>支持固定值、动态区间，以及充电开始、最高、截止温度和持续时间。</li>
               <li>支持电池循环次数与系统电量显示伪装。</li>
               <li>提供应用白名单、黑名单及仅充电时启用等控制方式。</li>
@@ -1159,9 +1190,10 @@
             <span class="feature-label">内核充电</span>
             <h3>温度链路与温度墙</h3>
             <ul>
-              <li>统一控制电池上层、底层、USB、MOS 和充电 PMIC 五项内核温度伪装。</li>
-              <li>覆盖 gauge_dbg_tbat、virtual_ic、usb-therm、BTB 等常见来源。</li>
-              <li>可设置真实电池断充阈值，达到阈值断充，降低 5℃ 后恢复。</li>
+              <li>欧加部分机型可统一控制电池上层、底层、USB、MOS 与充电 PMIC 温度链路。</li>
+              <li>欧加部分新内核支持 KMI6 桥接，具体能力以设备检测结果为准。</li>
+              <li>欧加内核温度墙以真实电池温度为准：达到设定阈值时断充，降温 5℃ 后恢复。</li>
+              <li>小米内核温度墙走独立适配路径，停充由原厂充电逻辑完成。</li>
               <li>关闭功能或进程退出时，主动恢复模块接管的内核输出。</li>
             </ul>
           </article>
@@ -1183,6 +1215,7 @@
             <ul>
               <li>显示状态、电量、电池与充电器功率、真实/伪装温度、电压、循环和容量。</li>
               <li>统计充电时段、持续时间、充入电量与能量。</li>
+              <li>v15.8 测试版修正部分机型的充电来源识别，并修复连接电脑时 USB 文件传输选项可能消失的问题。</li>
               <li>记录功率或电流、电量及温度曲线；充满后停止继续记录功率曲线。</li>
               <li>支持单/双电芯配置、历史记录、删除和完整长图导出。</li>
             </ul>
@@ -1193,6 +1226,7 @@
             <h3>厂商策略控制</h3>
             <ul>
               <li>修改 GPU、DDR 系统温度墙并挂载覆盖系统热控配置。</li>
+              <li>v15.8 测试版修复关闭「热控配置覆盖」后重启未恢复原厂温控的问题。</li>
               <li>支持全局禁用 Horae，或按应用配置 Horae 白名单与黑名单。</li>
               <li>包含 ColorOS 墓碑策略、移除超级省电与停用 HW 叠加层。</li>
               <li>一加设备可配置触控采样率；具体档位以设备实际支持为准。</li>
@@ -1230,6 +1264,10 @@
             <div class="addon-item">
               <strong>内核伪装温度墙<em class="platform-badge">OnePlus</em></strong>
               <span>统一启用电池上层、底层、USB、MOS 与充电 PMIC 伪装，并按真实电池温度断充，降低 5℃ 后恢复。</span>
+            </div>
+            <div class="addon-item">
+              <strong>小米内核温度墙</strong>
+              <span>v15.7 正式版开始适配。是否可用取决于机型、内核与系统版本。</span>
             </div>
             <div class="addon-item">
               <strong>欧加真全局旁路<em class="platform-badge">OnePlus</em></strong>
@@ -1292,8 +1330,8 @@
               <span>模块守护进程启动完成后发送系统通知，用于确认开机服务和伪装挂载已经运行。</span>
             </div>
             <div class="addon-item">
-              <strong>WebUI 外观与维护</strong>
-              <span>支持跟随系统、液态玻璃、触感反馈、弹出或平移切页、玻璃模糊、纯色或图片背景、兼容模式及恢复默认配置。</span>
+              <strong>控制界面与外观</strong>
+              <span>v15.7 正式版使用 WebUI；v15.8 测试版改用原生控制台，支持页面横滑、液态玻璃底栏、触感反馈和背景设置。</span>
             </div>
             <div class="addon-item">
               <strong>配套应用与流体云</strong>
@@ -1345,7 +1383,7 @@
     <div class="wrap footer-notices" aria-label="兼容性与退款说明">
       <p class="footer-notice">
         <strong>天玑设备兼容性提示</strong>
-        极少数搭载天玑处理器的设备刷入 AaTempSpoof 后可能出现电量显示异常。捐赠前请确认设备兼容性并充分考虑；捐赠完成后不支持以此为由退款。
+        v15.8 测试版已针对部分天玑设备的电量显示异常加入兼容处理，效果仍随机型和固件而异。捐赠前请确认设备兼容性并充分考虑；捐赠完成后不支持以此为由退款。
       </p>
       <p class="footer-notice">
         <strong>关于退款相关事宜</strong>
@@ -1370,17 +1408,20 @@
 
   <script>
     (() => {
-      const target = document.getElementById('latest-version');
-      if (!target) return;
+      const stable = document.getElementById('stable-version');
+      const testing = document.getElementById('test-version');
+      if (!stable || !testing) return;
 
-      const readVersion = (path) => {
-        const name = String(path || '').split('/').pop();
-        const match = /^AaTempSpoof_v(\d+(?:\.\d+)*)(?:\(测试\))?\.zip$/i.exec(name);
-        if (!match) return null;
-        return {
-          text: match[1],
-          parts: match[1].split('.').map((part) => Number.parseInt(part, 10) || 0)
-        };
+      const readJson = async (path) => {
+        const response = await fetch(path, { cache: 'no-store' });
+        if (!response.ok) throw new Error('version metadata unavailable');
+        return response.json();
+      };
+
+      const readTestVersion = (item) => {
+        if (!item || typeof item.path !== 'string') return null;
+        const match = /^AaTempSpoof_v(\d+(?:\.\d+)*)\(测试\)\.zip$/i.exec(item.path);
+        return match ? { text: match[1], parts: match[1].split('.').map(Number) } : null;
       };
 
       const compareVersion = (left, right) => {
@@ -1392,18 +1433,19 @@
         return 0;
       };
 
-      fetch('./filelist.json', { cache: 'no-store' })
-        .then((response) => {
-          if (!response.ok) throw new Error('version metadata unavailable');
-          return response.json();
-        })
+      readJson('./update.json')
         .then((data) => {
-          const versions = Array.isArray(data.files)
-            ? data.files.map((item) => readVersion(item && item.path)).filter(Boolean)
-            : [];
-          if (!versions.length) return;
-          versions.sort(compareVersion);
-          target.textContent = `当前最新版本：v${versions[versions.length - 1].text}`;
+          const match = data && typeof data.version === 'string' && /^v?(\d+(?:\.\d+)*)$/i.exec(data.version);
+          if (match) stable.textContent = `正式版 v${match[1]}`;
+        })
+        .catch(() => {});
+
+      readJson('./filelist.json')
+        .then((data) => {
+          if (!data || !Array.isArray(data.files)) return;
+          const versions = data.files.map(readTestVersion).filter(Boolean).sort(compareVersion);
+          testing.hidden = versions.length === 0;
+          if (versions.length) testing.textContent = `测试版 v${versions[versions.length - 1].text}`;
         })
         .catch(() => {});
     })();
