@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": 1796434289,
+  "generated": 1796437895,
   "files": [
     {
       "path": "AaTempSpoof_v14.5.zip",
@@ -147,42 +147,41 @@
     {
       "path": "cloud.json",
       "size": 245,
-      "mtime": 1796434289,
+      "mtime": 1796437895,
       "domain": "main",
-      "gitSha": "a605ec1c226b00802d531c126743374b4c22465e",
-      "sha256": "b70ad64895998669dca6f609f44c897b11fa5f1de6d045f0ad8861e677f966b3"
+      "gitSha": "5c703ae9a8d12b29ad2b7565d27774e0da22dd28",
+      "sha256": "cde274d66cb8ae4edf149adc2ed75f496465e16d9f8d18185832c1bacc81fc54"
     },
     {
       "path": "cloud.txt",
       "size": 249,
-      "mtime": 1796434289,
+      "mtime": 1796437895,
       "domain": "main",
-      "gitSha": "3411e51545d23d8ba3abb24ede79ad882be2d23b",
-      "sha256": "352a73504d35d4d2038738cd28426e5afe8c2f5add252c0dd6163865400c82ae"
+      "gitSha": "f38dc7be8ea4f3695167a73eaa5fee341a02b1c0",
+      "sha256": "bbabf0a576a89a7b7b113bc5e4c75ed8bd841bd3b79cc501641aa9b35ad8171c"
     },
     {
       "path": "donation.cache.v3",
-      "size": 129098,
-      "mtime": 1796434289,
+      "size": 129136,
+      "mtime": 1796437895,
       "domain": "main",
-      "gitSha": "1d2b208e264893b5573584b7411cd6de8dfd7950",
-      "sha256": "f33542905ce6fd2245095a4a22c1817128bf8f0104e4e5c0307d2437c316df73"
+      "gitSha": "1ec5e184682419a4cc56a23b8f5305bc8c5686dc",
+      "sha256": "6db905e350ee7d90b4b72123a29ea3f0bfb306b6ae7a770e39b93cda51899953"
     },
     {
       "path": "donation.cache.v3.sig",
       "size": 129,
-      "mtime": 1796434289,
+      "mtime": 1796437895,
       "domain": "main",
-      "gitSha": "379c8320261185e8570d3f568311391a7e48b5e6",
-      "sha256": "d698460abd622cc8e542434e93a8e245cff37e4cc99b94391b6b163f4a09da29"
+      "gitSha": "205ac1136b197d7ef59f2624103eeefe1b395228",
+      "sha256": "e236e4c9c40bcbbd41346400d4d41ef756919a364202279e8d506b1634bb2388"
     },
     {
       "path": "index.html",
-      "size": 43312,
-      "mtime": 1786456951,
+      "size": 45647,
+      "mtime": 1796437895,
       "domain": "main",
-      "gitSha": "67d39bed26af2a797002f0c71e01940b5a1017d9",
-      "sha256": "3b3da5dc42d0707245ebcffab30311a59e65854895a44327229bdc71072b989d"
+      "gitSha": "21e031f366814c534587e35fb2ce4450c40da4ac"
     },
     {
       "path": "register.html",
@@ -242,35 +241,35 @@
     },
     {
       "path": "捐赠名单.md",
-      "size": 44091,
-      "mtime": 1796434289,
+      "size": 44103,
+      "mtime": 1796437895,
       "domain": "main",
-      "gitSha": "038c13c43921a478fb61293fb9c815e86e69c2d3",
-      "sha256": "8afd512909f5299af8afa1fbce37dc3f69c3681a87fb85cbf2c114dea2c96fbb"
+      "gitSha": "5d8b086ba82eacc3a4953437d778eb08595fce6c",
+      "sha256": "1da48d787e796bb606f19416c35d84b1ef74bd12d5ca2bef545fb85d03e1f3ab"
     },
     {
       "path": "捐赠名单.md.sig",
       "size": 130,
-      "mtime": 1796434289,
+      "mtime": 1796437895,
       "domain": "main",
-      "gitSha": "d28ea2a9e820142f59bd500eed54c3809baad39e",
-      "sha256": "93c59e59fff3ae389f016b41bcc890795f2a16461cedfd13e0f7f50097eedf7a"
+      "gitSha": "89603738dc0b6887c628011615f8628d805dbef6",
+      "sha256": "f4c4ab260121bb31ae2f38dbfc5f70e721591dbec1a37169a2ac7ad165955cc6"
     },
     {
       "path": "捐赠策略.txt",
-      "size": 61164,
-      "mtime": 1796434289,
+      "size": 61181,
+      "mtime": 1796437895,
       "domain": "main",
-      "gitSha": "f70ff033c6959b39e9bbded14f9063057e6b47e8",
-      "sha256": "e94c2a045300d3c3a88e36f2d4bcb8f8e761aaa6751004fc6e86dbf78bdf9640"
+      "gitSha": "1ee46cd55f3ede339bf681cf7e3d4a51eca7c54a",
+      "sha256": "d5e126e91600425f42c7a0d0a6f564ac60b50183c69491a8310e91f7c7187acf"
     },
     {
       "path": "捐赠策略.txt.sig",
       "size": 129,
-      "mtime": 1796434289,
+      "mtime": 1796437895,
       "domain": "main",
-      "gitSha": "aa34d902853bd3cd9f3c50af7edd5aef1b5c167b",
-      "sha256": "bca41786e4c29faace3c34304223ee88ec24b1cf3ffb798020fa7f1cf93bb7c3"
+      "gitSha": "9ff8589b72917062e394859f808fc7357248bb7d",
+      "sha256": "edbac714348acae5dc6135452a20cf37a6a6d9ce4cf8e84ca59c33b55500e422"
     },
     {
       "path": "温度墙.txt",
