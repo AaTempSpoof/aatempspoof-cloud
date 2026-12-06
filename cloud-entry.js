@@ -21,8 +21,7 @@
   }
 
   function validBase(value) {
-    var base = normalizeBase(value);
-    return base === 'https://cloud.aatempspoof.top' || /^https:\/\/[-A-Za-z0-9.]+\.trycloudflare\.com$/i.test(base);
+    return /^https:\/\/[-A-Za-z0-9.]+\.trycloudflare\.com$/i.test(normalizeBase(value));
   }
 
   function readStored() {
@@ -77,15 +76,14 @@
   }
 
   function parseConfig(text) {
-    var api = String(text || '').match(/^api=([^\r\n]+)/mi);
+    var api = String(text || '').match(/^api=(https:\/\/[-A-Za-z0-9.]+\.trycloudflare\.com)\s*$/mi);
     var expires = String(text || '').match(/^expires=([0-9]+)\s*$/mi);
-    var base = api ? normalizeBase(api[1].trim()) : '';
-    if (!expires || !validBase(base)) throw makeRetryable('云端入口配置无效');
+    if (!api || !expires || !validBase(api[1])) throw makeRetryable('云端入口配置无效');
     var expiresMs = Number(expires[1]) * 1000;
     if (!isFinite(expiresMs) || expiresMs <= now() + 5000) {
       throw makeRetryable('云端入口配置已过期');
     }
-    return { base: base, expires: expiresMs };
+    return { base: normalizeBase(api[1]), expires: expiresMs };
   }
 
   function probe(base) {
@@ -175,7 +173,7 @@
         return probe(stored.base).then(function (base) { return { base: base, expires: stored.expires }; });
       });
     }
-    if (validBase(global.location.origin)) {
+    if (/\.trycloudflare\.com$/i.test(global.location.hostname || '')) {
       tasks.push(function () {
         return probe(global.location.origin).then(function (base) {
           return { base: base, expires: now() + 5 * 60 * 1000 };
