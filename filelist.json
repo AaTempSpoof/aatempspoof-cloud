@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": 1796725574,
+  "generated": 1796725639,
   "files": [
     {
       "path": "AaTempSpoof_v14.5.zip",
@@ -147,18 +147,18 @@
     {
       "path": "cloud.json",
       "size": 224,
-      "mtime": 1796725304,
+      "mtime": 1796725639,
       "domain": "main",
-      "gitSha": "932515e47825edc8973b2d5759af197a0ebda051",
-      "sha256": "9dcfa0e7ba2c983b6d6fa225f0bf1b7698f01652fce6da32d858a4b5efba655f"
+      "gitSha": "bd79c4173a101fabf4854b0bfd42c9f60f5596c3",
+      "sha256": "ddbaa974635dee58797ee01bb518d360eb76ae2c7d4310f3e6ed6a52813c1a10"
     },
     {
       "path": "cloud.txt",
       "size": 224,
-      "mtime": 1796725304,
+      "mtime": 1796725639,
       "domain": "main",
-      "gitSha": "e6ae1e5f8a3a608e954d7270a1cb7bf65ea5e900",
-      "sha256": "75354a1bacac312e7e0255f31ceac3475a9916b45290eda15c96d810b209bd87"
+      "gitSha": "bc1dd50d65996400392d1f70e0da2552d915f8a6",
+      "sha256": "030607fb055cf85cf03db36fdeb8270a283bdf78e136a886c4fb8caebb9f2e74"
     },
     {
       "path": "donation.cache.v3",
@@ -289,35 +289,35 @@
     },
     {
       "path": "温度墙机型规则.txt",
-      "size": 1795,
-      "mtime": 1796725574,
+      "size": 1812,
+      "mtime": 1796725639,
       "domain": "main",
-      "gitSha": "4c001bd4e4c739ee49c180136d4344dcbe4ec59b",
-      "sha256": "529c9acb39d93d225a11760e49aad2ebaaf6ffbb0653892f47badcd64a264686"
+      "gitSha": "da305d316d69de8b684b8776be25675da7efc776",
+      "sha256": "460a66fa0772d069c5aca01a2a2fa5739d105d7398838441fc53988b10f6a725"
     },
     {
       "path": "温度墙机型规则.txt.sig",
       "size": 129,
-      "mtime": 1796725574,
+      "mtime": 1796725639,
       "domain": "main",
-      "gitSha": "ba4b3818098786a6096f35178980e3adb023e46d",
-      "sha256": "dd86a285a9e3f2d9b7bf8b3dc65afcfa96dcf67fcc5d746fac7ae99aa1925d53"
+      "gitSha": "cd1771f7138281d08db2e768f77dda8a34cb7897",
+      "sha256": "26f3e1ded70bf6226fc9a0d1c0c03c98da37a51d8b10ba7c1ee9f2705b3e0694"
     },
     {
       "path": "温度墙策略.txt",
-      "size": 1855,
-      "mtime": 1796725574,
+      "size": 1872,
+      "mtime": 1796725639,
       "domain": "main",
-      "gitSha": "d22215f9dfffe86b556a4995b892c8a3f31c3b8b",
-      "sha256": "2d4b294589b1a66f23971072ce78583a9c944b3a540526e630a2bf7f27fa2b6e"
+      "gitSha": "ea502d6ce60d68284805c3564996e80a0a3616f1",
+      "sha256": "c8e3c986f3effa192089e720a7a07fd98d6681de996e1377b59fbeef1de6ee9b"
     },
     {
       "path": "温度墙策略.txt.sig",
       "size": 129,
-      "mtime": 1796725574,
+      "mtime": 1796725639,
       "domain": "main",
-      "gitSha": "e650b8ac0ea40207d085270bfc3b292e93b5f241",
-      "sha256": "8c178a298c06a92c7f6df984fe52e65103890da81ede201cb92db52b25539e30"
+      "gitSha": "acab2540f2b68548dc2597385ed6e1875ba31239",
+      "sha256": "44f39d1f8ecb9e36964b2d808269b262d49e9152d389fe91061d4716c86dde1c"
     },
     {
       "path": "黑名单.md",
