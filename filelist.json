@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": 1797084723,
+  "generated": 1797091057,
   "files": [
     {
       "path": "AaTempSpoof_v14.5.zip",
@@ -130,11 +130,10 @@
     },
     {
       "path": "changelog.md",
-      "size": 1656,
-      "mtime": 1791262302,
+      "size": 2961,
+      "mtime": 1797091057,
       "domain": "main",
-      "gitSha": "d47a51d6d2a7aef2faeaed216b98934127b245bd",
-      "sha256": "024f3735a0aa961cdd3db5b4c2592acf99fdc5d959038a42962248e0a54c0ee0"
+      "gitSha": "7fcdbddbf303cee3d610c6e8926e775136037106"
     },
     {
       "path": "cloud-entry.js",
@@ -147,34 +146,34 @@
     {
       "path": "cloud.json",
       "size": 224,
-      "mtime": 1797084723,
+      "mtime": 1797091057,
       "domain": "main",
-      "gitSha": "34177351ba6b26d3c45eae248324d2a36bbbdeb0",
-      "sha256": "495e6942a1521c822bc8f71abd19d5a5b1c8fe77d5c29083e969250a6eb699dc"
+      "gitSha": "08dfd406bd7308fb21085e4f68922b985834aa79",
+      "sha256": "e850cb519985cc8da678b52b100847ce03b0ca5de57c790f3914000388e71b5a"
     },
     {
       "path": "cloud.txt",
       "size": 224,
-      "mtime": 1797084723,
+      "mtime": 1797091057,
       "domain": "main",
-      "gitSha": "0dd2f2a395afa7fe19f1f396a0de4123889a9899",
-      "sha256": "52bda481a3f22ec4b4ebbc892c404bb54455f1baa94bd4467d4a2fcd3a1cad9e"
+      "gitSha": "161bb370570bf2752b28dfb25792319e4f2b1d67",
+      "sha256": "399550eeafe67b1e4098b3c1782d5306802398a8bd741c8b0c066bcac16f219c"
     },
     {
       "path": "donation.cache.v3",
-      "size": 132670,
-      "mtime": 1797084723,
+      "size": 132708,
+      "mtime": 1797091057,
       "domain": "main",
-      "gitSha": "7a13452663012725024cf2378811653917a357b3",
-      "sha256": "d3cc93a0217d3286c11ea169ad0220f3374f52ba88117adcad6f8b19c0e54c0d"
+      "gitSha": "debd3085993773ae2917ad4304924b073801d5d6",
+      "sha256": "fa3583825a68b5e87d547907c34ee8162ec9a54fb1197b2a6f983a38836ec6e0"
     },
     {
       "path": "donation.cache.v3.sig",
       "size": 129,
-      "mtime": 1797084723,
+      "mtime": 1797091057,
       "domain": "main",
-      "gitSha": "13080981334277e16f04674b2b34c178e3ef32d6",
-      "sha256": "68f408f41281ceeb8ba76dd3a881b0015463ec6ee9d6953cbf23eacd719c2f7c"
+      "gitSha": "77fb2a9db9d8abec18182a7d6b862173013ce56c",
+      "sha256": "b732b677283da9445d3697a889a0ffe002d22d9d30b5fd70a9d48d5e60604d38"
     },
     {
       "path": "index.html",
@@ -234,42 +233,41 @@
     {
       "path": "update.json",
       "size": 211,
-      "mtime": 1794064121,
+      "mtime": 1797091057,
       "domain": "main",
-      "gitSha": "c78f272373a74bf928277401b0f91ce323ba0a89",
-      "sha256": "b7d362b07d15ab8e950995b69dcc9ea9d3f35abea937ae23bfe79cf294ca2ef4"
+      "gitSha": "f6721e119a0e719c3ad114905f97d165d62debcd"
     },
     {
       "path": "捐赠名单.md",
-      "size": 45341,
-      "mtime": 1797084723,
+      "size": 45353,
+      "mtime": 1797091057,
       "domain": "main",
-      "gitSha": "9435470bca6cf28bd354d3ff2957595e260ac33d",
-      "sha256": "91b505a8e57028fcf1574111a921d9ba4d14b7cbcbeb390342c8957b4265a654"
+      "gitSha": "253a94099c9e31297e0bfc0570e1f3b16ed6b651",
+      "sha256": "0b06e8a8bac89ca414ab117089d56ad62a2827a00ad8c464028381da8492cc43"
     },
     {
       "path": "捐赠名单.md.sig",
       "size": 130,
-      "mtime": 1797084723,
+      "mtime": 1797091057,
       "domain": "main",
-      "gitSha": "1a9a0831fd5bb089d333cb8191d0e5c2b562832b",
-      "sha256": "6847143085980fb4c7a6c3dac0a797d66aa1ab1b2f04d153d03d811673679476"
+      "gitSha": "5427aab93b0acd923787b8bc229b91334a822510",
+      "sha256": "2bcfc620471176504c9fcb70815695268cefd62d3e0c6f6cc95c0075cad83383"
     },
     {
       "path": "捐赠策略.txt",
-      "size": 62884,
-      "mtime": 1797084723,
+      "size": 62901,
+      "mtime": 1797091057,
       "domain": "main",
-      "gitSha": "9c5a7fba54b059436e0c52ecfe5ec665798b5935",
-      "sha256": "a2400b8d61a29bddd78ec370688c1f7b74f2e61fb76caf2188d5b22e7d133867"
+      "gitSha": "64e078efe522f02f5f776234bed0c275a169bc08",
+      "sha256": "cd7b2003274e9598db59550cf2b6c732ff53a90d5960a2c1cc261c80d6748aef"
     },
     {
       "path": "捐赠策略.txt.sig",
       "size": 129,
-      "mtime": 1797084723,
+      "mtime": 1797091057,
       "domain": "main",
-      "gitSha": "11620ed4bd6f14bdcab7e3deb6537f542fff088e",
-      "sha256": "203f333b456f9306222d9c7c852452e29f39a4cc7eef1ec473b6a833938deb1b"
+      "gitSha": "099e46a8ddf43235b70ddc2ffe3437c40302cee2",
+      "sha256": "beddb5feb3ea19ffb19302d55ffe80093a6509c00259bf39273294cf12830c8e"
     },
     {
       "path": "温度墙.txt",
