@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": 1797397117,
+  "generated": 1797402066,
   "files": [
     {
       "path": "AaTempSpoof_v14.5.zip",
@@ -91,10 +91,10 @@
     {
       "path": "AaTempSpoof_v16.0(测试).zip",
       "size": 8096613,
+      "mtime": 1797397117,
       "domain": "main",
       "gitSha": "ccf244bc88861beab404e79a88071b311b682af7",
-      "sha256": "84685b7109b23476029def7cb993cf5892cc7eb70ec6f0786fc0b5a8191bad32",
-      "mtime": 1797397117
+      "sha256": "84685b7109b23476029def7cb993cf5892cc7eb70ec6f0786fc0b5a8191bad32"
     },
     {
       "path": "AaTempSpoof_内核伪装温度墙风险免责声明.docx",
@@ -163,34 +163,34 @@
     {
       "path": "cloud.json",
       "size": 224,
-      "mtime": 1797396859,
+      "mtime": 1797402066,
       "domain": "main",
-      "gitSha": "9885beca04374b58506166dab7ab1275fdf811fe",
-      "sha256": "0cfd2f341fe54669356586d5e9efe30652f1483bea8cde85e40e1123bea3a622"
+      "gitSha": "401dda3d241bfc7d8af95b01f723c989d7ce819a",
+      "sha256": "ba04d838c095c007b00c8504b64f7a1df7d56f2680403cf37b63ab362a1ad6e7"
     },
     {
       "path": "cloud.txt",
       "size": 224,
-      "mtime": 1797396859,
+      "mtime": 1797402066,
       "domain": "main",
-      "gitSha": "baec15b43f85012fafb2f3da38924dc533d4ac8f",
-      "sha256": "3943b15f25e13a4bab0988135a8e0e340cccb18d00c35c09c610b6c67365e738"
+      "gitSha": "2211bfe0e3316a9197db7d6710057f5e5318d3f3",
+      "sha256": "3ee495ca1717b2e5c302d5e07a10fa71cd0ea87aea3f1b58aa78aaf8314d1989"
     },
     {
       "path": "donation.cache.v3",
-      "size": 134532,
-      "mtime": 1797396447,
+      "size": 134494,
+      "mtime": 1797402066,
       "domain": "main",
-      "gitSha": "7a08ba5e72160e0f7c7849abeeb3e61837c84bbe",
-      "sha256": "e0ff098f71690ecddd7af0068e2ce7d8a7333545526e3df980c8e21f8e3daafc"
+      "gitSha": "f28ad2a85a115246ded64a0cbb3019c2f18d0112",
+      "sha256": "3aa5036a6a7e5b1f3a55df323274c77f51ec0c339a2924cfb425786c8c154f6b"
     },
     {
       "path": "donation.cache.v3.sig",
       "size": 129,
-      "mtime": 1797396447,
+      "mtime": 1797402066,
       "domain": "main",
-      "gitSha": "107f6425c251b490727c51338dcbe167fbf5a97d",
-      "sha256": "bac64926ce6cca26c0fc84a373b91a39907fac7ec853a9a46eab4044685ede69"
+      "gitSha": "9cb2ac910232c11dce4cadf52649d68182644194",
+      "sha256": "a32dc08cc881ce94be018fac5672bebf707d44d183f1e9cc81e925dd507649a0"
     },
     {
       "path": "index.html",
