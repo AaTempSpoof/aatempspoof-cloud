@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": 1797855730,
+  "generated": 1797861460,
   "files": [
     {
       "path": "AaTempSpoof_v14.5.zip",
@@ -163,34 +163,34 @@
     {
       "path": "cloud.json",
       "size": 224,
-      "mtime": 1797855730,
+      "mtime": 1797861460,
       "domain": "main",
-      "gitSha": "d1c5f4089a52c3baed58a67bb871b603bd8ddaed",
-      "sha256": "b0f1cce3585bddd58d35848b3b7773f860f87abfd7f2abfd417207e58db1bbaf"
+      "gitSha": "3a3ad8b911e105e2f81aa9157e0546be09612db5",
+      "sha256": "c9c715392b4b66cea471cbc10e4906de349c00b70b6cfb7250e054ac62f349f8"
     },
     {
       "path": "cloud.txt",
       "size": 224,
-      "mtime": 1797855730,
+      "mtime": 1797861460,
       "domain": "main",
-      "gitSha": "4301a370d4a9c126b94a6ceabd8e766d8d39f455",
-      "sha256": "3d1c1197a8ad67598e78286c33192263c385eb342a57ffe7e4a2d1c6a6531c1a"
+      "gitSha": "10facac600971db499508857daa44a435afab13d",
+      "sha256": "e958e7e2767601f2e9cbd0a3683e8fcb53c2db6fb8dc80eaa1ed6cb91dd29308"
     },
     {
       "path": "donation.cache.v3",
-      "size": 136356,
-      "mtime": 1797855730,
+      "size": 136394,
+      "mtime": 1797861460,
       "domain": "main",
-      "gitSha": "4025e9353bbc2b0c2d3d3def51e6626dbbd63f91",
-      "sha256": "037edd170d3e57198110df64de3250109bbeed965b60088fdf2d0872cca2ef58"
+      "gitSha": "f4e28c1b9ff323a51f5cf50f9acfdfafec814633",
+      "sha256": "ce9e8437bd4e13f45d75142907e6772f213cbf40a45a598f3c628aa2e2f1f06b"
     },
     {
       "path": "donation.cache.v3.sig",
       "size": 129,
-      "mtime": 1797855730,
+      "mtime": 1797861460,
       "domain": "main",
-      "gitSha": "d93df241281cd054776bc5bb74153e444c1f20f1",
-      "sha256": "a58d704f14a0443b140e481308d11723a805aac14fc85b68f184f2ffcf223b60"
+      "gitSha": "17eadf7d8ae42e477e0e90e8a9afb8535420d5da",
+      "sha256": "c2277e341f7d1d17bae47635d2f7db7bd899d4e9ab0f1cc45a2de862b8c5f141"
     },
     {
       "path": "index.html",
