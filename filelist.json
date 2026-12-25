@@ -106,11 +106,11 @@
     },
     {
       "path": "admin.html",
-      "size": 3914,
-      "mtime": 1789898449,
+      "size": 749,
+      "mtime": 1798165084,
       "domain": "main",
-      "gitSha": "a698af008f5dc50eebc67f960eab58a56259bde3",
-      "sha256": "f6522638ba276830c4829885d9a4644817638beed13f607be9b05e7b9155a57a"
+      "gitSha": "a3a9226160d90622f61dd84cccf4f657e856c4b4",
+      "sha256": "c13e1965abe79bfdea48df7c3976e8e2de7a3771b7f831312a1a60cfa1f6d811"
     },
     {
       "path": "assets/proof-oplus-unlimited-wall-71c.png",
@@ -135,14 +135,6 @@
       "domain": "main",
       "gitSha": "3d54588e886f6a4801b28f83f597bdb61fa6a1cd",
       "sha256": "e887931babe48d18f94fe71c20c032588f0741fdb403fbd9dc6cf8d8d63f8025"
-    },
-    {
-      "path": "capabilities/0c055c83fdf5e2756d127461b8abda6d8078d40b70068b870fb14e2cc069207f.cap",
-      "size": 486,
-      "mtime": 1785349080,
-      "domain": "main",
-      "gitSha": "0e4b13b073bd21796e45ecd1d439ad7e48acf0f9",
-      "sha256": "b26523e5109f7793e47a6d19e63560ca81e8f4559670ed68418d7e70a26891d6"
     },
     {
       "path": "changelog.md",
@@ -194,18 +186,19 @@
     },
     {
       "path": "index.html",
-      "size": 45647,
-      "mtime": 1796437895,
+      "size": 45703,
+      "mtime": 1798165084,
       "domain": "main",
-      "gitSha": "21e031f366814c534587e35fb2ce4450c40da4ac"
+      "gitSha": "6c1fe05e44f7dc206a2e450ce2254009670d4723",
+      "sha256": "52d297ec4adf60c0c7f480b71273e2bae5482a8bd4e602aa0287be89e430fd17"
     },
     {
       "path": "register.html",
-      "size": 17515,
-      "mtime": 1793504416,
+      "size": 773,
+      "mtime": 1798165084,
       "domain": "main",
-      "gitSha": "3bd8ab065097cd999131c2879c2a4717c383bb30",
-      "sha256": "b3e0b6bcad3c054b93818133ac9ee7b33010d9e49d0dbf4830030b2dc53e6010"
+      "gitSha": "0eb8e99ac18e78112413241eec11cd85550251da",
+      "sha256": "51c7b8c4cbe285676af6c1852619f47e8ba0b5e61d63b77d6bad44316d9b70a7"
     },
     {
       "path": "register.sh",
@@ -233,19 +226,19 @@
     },
     {
       "path": "sponsor.html",
-      "size": 31000,
-      "mtime": 1788011639,
+      "size": 764,
+      "mtime": 1798165084,
       "domain": "main",
-      "gitSha": "22214416629cd57029050193cd7c57099290ec1f",
-      "sha256": "690394d8190c3c24812cfc867d5d89670d4766c2215dcc7bf35ef5daedb785eb"
+      "gitSha": "b6d7e6249726c7a51c80e0921adcd286e92bbf3f",
+      "sha256": "4773081160660e7c43cec21ec58ff93370697756ac39dbadb623924c5cbb516a"
     },
     {
       "path": "temperature-wall-register.html",
-      "size": 9251,
-      "mtime": 1785395836,
+      "size": 836,
+      "mtime": 1798165084,
       "domain": "main",
-      "gitSha": "a45d196edb8c3e8a451738ecc1fb9b61a1ba61b5",
-      "sha256": "21d6e4a779bf57c4f0b35d303e472c692c453be3a999c7a9c50c4a06f6f454cb"
+      "gitSha": "624967ae8c15ae2520d4cd6d21b13d9e19849a90",
+      "sha256": "7345340e3d197280d9f5f84f5207918c4a5b08ab5d956b37ed3f4fbc34c1580c"
     },
     {
       "path": "update.json",
