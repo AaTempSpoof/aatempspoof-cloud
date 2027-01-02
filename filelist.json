@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": 1798860756,
+  "generated": 1798866290,
   "files": [
     {
       "path": "AaTempSpoof_v14.5.zip",
@@ -99,6 +99,14 @@
       "sha256": "ca71dbfc29486622847e0d988e127dbcc275ead22a00269addde976798c7cc84"
     },
     {
+      "path": "AaTempSpoof_v16.0.zip",
+      "size": 8398937,
+      "mtime": 1798866290,
+      "domain": "main",
+      "gitSha": "c708fa504b579983d781f0746dc89123393da4ca",
+      "sha256": "4775d95fcfb3e4e528e2125ed0df448b9d1007da69296e0763919ec00a73877f"
+    },
+    {
       "path": "AaTempSpoof_内核伪装温度墙风险免责声明.docx",
       "size": 14203,
       "mtime": 1785414956,
@@ -140,11 +148,11 @@
     },
     {
       "path": "changelog.md",
-      "size": 426,
-      "mtime": 1797163734,
+      "size": 5328,
+      "mtime": 1798866290,
       "domain": "main",
-      "gitSha": "792bde2b44cafa46b3779184dc2f6082f712a058",
-      "sha256": "aded4c5f6c4d0df09f5579c420a253fa110c0429edf15d24cd147b974ec5a4a6"
+      "gitSha": "3fb0971577876ee1a642348dbec1bbff19b3ab13",
+      "sha256": "33ce0b472f67d8965cbf49cc0d06932ff749e045e3267c65075ad5a8379f1975"
     },
     {
       "path": "cloud-entry.js",
@@ -245,10 +253,10 @@
     {
       "path": "update.json",
       "size": 211,
-      "mtime": 1797163734,
+      "mtime": 1798866290,
       "domain": "main",
-      "gitSha": "83dd1f92973c9b8ca0b27c732d1b3bdbe42bb9c3",
-      "sha256": "0c747b932995af3861fe08a2e4be6dd7bbaf26c73f6a4d3c1d0983eeaa5854d7"
+      "gitSha": "3d7504228b6a12be24672e5921d33fc39df1eec6",
+      "sha256": "13f1643566a8891a30ec2af3b8e6b9abb0bf20acd93f74e16d936e7723b0942b"
     },
     {
       "path": "温度墙.txt",
